@@ -10,16 +10,15 @@ characters, not only whitespace).
 import os
 
 ENTRY = (
-    "SMOKY PEANUT-LIME NOODLES: 1 pack, upgraded.\n"
+    "SMOKY PEANUT-LIME NOODLES — one pack, upgraded.\n"
     "Broth: 1 tbsp peanut butter, 1 tsp miso, 1 tsp chilli crisp, "
     "1 tsp rice vinegar, 1/2 tsp sugar.\n"
-    "Protein: 80 g sliced chicken. Veg: 60 g spinach, 50 g carrot, "
+    "Protein: 80 g chicken thigh. Veg: 60 g spinach, 50 g carrot, "
     "2 spring onions. Egg: 1 large. Toppings: 1 tsp sesame, 1 tsp "
     "fried garlic, 1 lime wedge.\n"
     "1. Boil 500 ml water, high; cook egg 6.5 min, chill, peel.\n"
-    "2. Same pot: whisk in the pack's seasoning, miso, peanut butter, "
-    "30 sec.\n"
-    "3. Noodles in, medium-high, 2.5 min.\n"
+    "2. Same pot: whisk in seasoning, miso, peanut butter, 30 sec.\n"
+    "3. Noodles in, medium-high, 2 min.\n"
     "4. Add chicken + carrot, 2 min. Off heat, add spinach + onions, "
     "rest 1 min.\n"
     "5. Bowl it; halve the jammy egg on top, scatter sesame + garlic, "
